@@ -1,0 +1,26 @@
+<body>
+  <h1>Rainbow Keyboard</h1>
+
+  <div class="panel">
+    <button id="start">Start Audio</button>
+
+    <label for="waveform">Waveform:</label>
+    <select id="waveform">
+      <option value="sine" selected>Sine</option>
+      <option value="sawtooth">Sawtooth</option>
+    </select>
+    
+  </div>
+
+  <div class="now">
+    <div><strong>You're pressing:</strong> <span id="pressedKeys">—</span></div>
+    <div><strong>You're playing:</strong> <span id="nowPlaying">—</span></div>
+  </div>
+
+  <p class="hint">
+    Background color changes based on the pitch of the notes you play.
+    When multiple keys are pressed, the color shows their average.
+  </p>
+
+  <script src="./main.js"></script>
+</body>
